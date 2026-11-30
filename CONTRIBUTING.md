@@ -1,4 +1,4 @@
-# Contributing to Custom Guru
+# Contributing to MindEcho
 
 Thanks for your interest in contributing! This project is an open-source engine for
 building **grounded, auditable** AI personas — every answer is either tied to a verified

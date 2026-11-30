@@ -1,4 +1,4 @@
-"""OpenAI provider adapter for Custom Guru.
+"""OpenAI provider adapter for MindEcho.
 
 Talks to the OpenAI API with plain `requests` (no vendor SDK dependency):
   - Chat:       POST /chat/completions  (OpenAI Chat Completions format)

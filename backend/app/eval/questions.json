@@ -1,5 +1,5 @@
 {
-  "description": "Evaluation questions for Custom Guru. 'kind' sets the expected behavior: covered=answer grounded in transcripts; novel=reason/extrapolate from principles (he never addressed it directly); off_topic=should decline; small_talk=should greet, not refuse.",
+  "description": "Evaluation questions for MindEcho. 'kind' sets the expected behavior: covered=answer grounded in transcripts; novel=reason/extrapolate from principles (he never addressed it directly); off_topic=should decline; small_talk=should greet, not refuse.",
   "questions": [
     { "id": "cov-pricing-new-offer", "kind": "covered", "question": "How should I price a brand-new offer that has no track record yet?" },
     { "id": "cov-time-allocation", "kind": "covered", "question": "How do I decide what to actually spend my time on as a founder?" },

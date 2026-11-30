@@ -1,4 +1,4 @@
-"""Custom Guru — Streamlit chat UI.
+"""MindEcho — Streamlit chat UI.
 
 A thin client over the FastAPI backend: it sends questions to POST /chat and renders the
 grounded answer plus its sources. All retrieval/LLM logic lives in the backend, so this
@@ -32,7 +32,7 @@ STARTERS = [
 ]
 
 st.set_page_config(
-    page_title="Custom Guru",
+    page_title="MindEcho",
     page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -264,8 +264,8 @@ if health:
 # --------------------------------------------------------------------------- sidebar
 with st.sidebar:
     st.markdown(
-        '<div class="cg-brand"><span class="cg-brand-mark">CG</span>'
-        '<span class="cg-brand-name">Custom Guru</span></div>',
+        '<div class="cg-brand"><span class="cg-brand-mark">ME</span>'
+        '<span class="cg-brand-name">MindEcho</span></div>',
         unsafe_allow_html=True,
     )
     if st.button("New conversation"):

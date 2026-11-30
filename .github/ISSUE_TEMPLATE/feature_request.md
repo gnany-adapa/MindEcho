@@ -14,7 +14,7 @@ labels: enhancement
 
 ## Does this affect the groundedness contract?
 
-<!-- Custom Guru guarantees that answers either cite a verified source quote or are explicitly
+<!-- MindEcho guarantees that answers either cite a verified source quote or are explicitly
      labelled as reasoned extrapolation. If your feature touches retrieval, citation, reasoning,
      or the faithfulness critic, note how the contract is preserved (or intentionally relaxed and
      why). -->

@@ -12,7 +12,7 @@ Closes #<!-- issue number, or delete this line -->
 
 ## How was it tested?
 
-<!-- Custom Guru has two test tiers:
+<!-- MindEcho has two test tiers:
      - Offline suite (`pytest -q`) — fast, no LLM calls, safe on CI.
      - Live smoke-test — manual run against a real corpus + provider key (never in CI).
      Check everything that applies. -->
@@ -23,7 +23,7 @@ Closes #<!-- issue number, or delete this line -->
 
 ## Groundedness contract
 
-<!-- Custom Guru's core promise: every answer either traces to a verified source quote or is
+<!-- MindEcho's core promise: every answer either traces to a verified source quote or is
      clearly labelled as extrapolation. Confirm the boxes that apply. -->
 
 - [ ] This change does not touch the retrieval, citation, or reasoning paths — no contract review needed
