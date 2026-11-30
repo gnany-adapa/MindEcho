@@ -28,5 +28,8 @@ Maintainers are responsible for clarifying and enforcing standards and may take 
 corrective action in response to any behavior they deem inappropriate.
 
 ## Attribution
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org),
-version 2.1.
+This Code of Conduct is adapted and shortened from
+[Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/),
+by the Contributor Covenant contributors. The original and this adaptation are
+available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/);
+see the [version 2.1 license](https://raw.githubusercontent.com/ContributorCovenant/contributor_covenant/2.1/LICENSE.md).
