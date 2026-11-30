@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+- Include supporting source quotes from reasoned answers in evaluation evidence.
+  The judge previously read only grounded-answer excerpts, leaving principle citations
+  without their supporting text during scoring.
+
 ### Added
 - **Grounded Q&A with verified inline citations** — every quoted span is checked to
   literally exist in the source corpus; fabricated or paraphrased citations are dropped,

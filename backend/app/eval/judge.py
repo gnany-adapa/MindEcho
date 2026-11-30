@@ -55,8 +55,12 @@ def _as_int(value, default: int = 0) -> int:
 
 
 def judge_answer(question: str, answer: str, citations: list[dict], provider: LLMProvider) -> dict:
+    # Grounded citations carry an excerpt; reasoned citations carry a supporting quote.
     evidence = (
-        "\n".join(f"- \"{c.get('excerpt', '')}\" ({c.get('source', '?')})" for c in citations)
+        "\n".join(
+            f"- \"{c.get('excerpt') or c.get('quote') or ''}\" ({c.get('source', '?')})"
+            for c in citations
+        )
         or "(no sources were cited)"
     )
     prompt = _RUBRIC.format(question=question, answer=answer, evidence=evidence)
