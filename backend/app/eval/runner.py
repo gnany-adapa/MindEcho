@@ -130,7 +130,7 @@ if __name__ == "__main__":
     on = comparison["on"]
     counts = comparison["counts"]
 
-    print(f"\n=== Custom Guru eval — critic A/B ({on['n']} questions) ===")
+    print(f"\n=== MindEcho eval — critic A/B ({on['n']} questions) ===")
     print(f"{'metric':<20} {'critic OFF':>12} {'critic ON':>12}")
     print("-" * 46)
     print(f"{'groundedness':<20} {str(off['groundedness']):>12} {str(on['groundedness']):>12}")

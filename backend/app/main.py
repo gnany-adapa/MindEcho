@@ -1,4 +1,4 @@
-"""Custom Guru FastAPI application.
+"""MindEcho FastAPI application.
 
 Exposes a health check and the grounded persona chat endpoint.
 """
@@ -13,7 +13,7 @@ from backend.app.config import settings
 from backend.app import obs
 from backend.app.rag.retriever import VectorStoreNotFoundError
 
-app = FastAPI(title="Custom Guru", version="0.1.0")
+app = FastAPI(title="MindEcho", version="0.1.0")
 
 
 class ChatRequest(BaseModel):

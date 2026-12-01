@@ -1,4 +1,4 @@
-"""Environment-driven configuration for Custom Guru.
+"""Environment-driven configuration for MindEcho.
 
 All tunables live here and are read from environment variables (loaded from a local
 `.env` file via python-dotenv). Nothing secret is hard-coded.

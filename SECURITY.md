@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Custom Guru is in active development. Only the latest commit on `main` receives security fixes.
+MindEcho is in active development. Only the latest commit on `main` receives security fixes.
 
 | Version | Supported |
 |---|---|
@@ -52,7 +52,7 @@ anonymous.
 
 ## Notes on data handling
 
-Custom Guru is a **local-first tool**; it ships with no hosted service and no server you do not
+MindEcho is a **local-first tool**; it ships with no hosted service and no server you do not
 run yourself. The only sensitive item it handles at runtime is the **LLM provider API key** (read
 from `.env`, which is gitignored). Persona corpus transcripts under `data/` are also gitignored
 and are never committed. The repo itself ships with no credentials and no persona data.
